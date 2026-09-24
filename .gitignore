@@ -1,0 +1,37 @@
+# Node & Dependencies
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.lockb
+bun.lock
+
+# Expo & Web builds
+**/.expo/
+**/dist/
+**/web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Go binaries & build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+*.test
+*.out
+
+# Environment & Secrets
+.env
+.env*.local
+*.pem
+*.key
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.tsbuildinfo
